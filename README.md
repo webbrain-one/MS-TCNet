@@ -1,3 +1,5 @@
+
+
 # MS-TCNet: An effective Transformer–CNN combined network using multi-scale feature learning for 3D medical image segmentation 
  [paper](https://www.sciencedirect.com/science/article/abs/pii/S0010482524001410)
 
@@ -43,7 +45,7 @@ MSD BraTS dataset [download](http://medicaldecathlon.com/dataaws/)
         ├── dataset.json  
 ```
 You can refer to the corresponding JSON files for the data partitioning of each dataset. We have stored these files in the [data json folder](https://github.com/AustinYuAo/MS-TCNet/tree/main/MS-TCNet/dataset%20json). You can also copy these files to the corresponding dataset folder for training.
-## Trainning
+## Training
 ### Synapse dataset  
 python main.py --max_epochs=8000 --batch_size=2 --logdir=mstcnet_synapse --save_checkpoint --data_dir=your_dataset_dir --json_list=dataset_Synapse.json --model_name=mstcnet_synapse --workers=6  
 
